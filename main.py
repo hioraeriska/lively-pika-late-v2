@@ -1,3 +1,5 @@
+"""Write the one-line funniest-excuse entry to entry.txt."""
+
 import os
 
 LINE = (
